@@ -1,1 +1,1 @@
-# lab-1-html-TechDan
+# labs-html-TechDan
